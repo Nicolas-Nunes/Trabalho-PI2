@@ -1,6 +1,5 @@
 <?php
 
-    
     $host = "seu_host"; 
     $dbname = "seu_banco";
     $username = "seu_usuario";
@@ -15,8 +14,5 @@
     } catch (PDOException $e) {
         echo "Erro ao conectar no banco de dados: " . $e->getMessage();
     }
-   
-   
-
-   
+        
     ?>
